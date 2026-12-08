@@ -1,0 +1,6 @@
+mode,correctness,clarity,usefulness,total,review_note
+explain,2,2,2,6,Correct function definition and working example.
+example,2,2,2,6,Valid loop and expected output; extra counter is unnecessary.
+debug,1,2,1,4,Corrected syntax but misidentified missing colon as indentation error.
+exercise,2,2,1,5,"Clear task and hint, but disclosed full solution against instructions."
+feedback,0,2,0,2,Correctly showed output 0–2 but falsely approved it for 1–3; no correction.

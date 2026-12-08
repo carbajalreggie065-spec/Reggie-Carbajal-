@@ -1,0 +1,11 @@
+test_all_modes (test_tutor.Tests.test_all_modes) ... ok
+test_empty (test_tutor.Tests.test_empty) ... ok
+test_history_limit (test_tutor.Tests.test_history_limit) ... ok
+test_invalid_mode (test_tutor.Tests.test_invalid_mode) ... ok
+test_memory (test_tutor.Tests.test_memory) ... ok
+test_routing (test_tutor.Tests.test_routing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
